@@ -44,7 +44,7 @@ Attention: existing output files will be overwritten without warning.
 ### Copy
 Copy selected elements in drawing. This tool does not occupy the system clipboard. Keyboard shortcut: **Ctrl+C**
 
-### Copy
+### Cut
 Copy and erase selected elements in drawing. This tool does not occupy the system clipboard. Keyboard shortcut: **Ctrl+X**
 
 ### Paste
