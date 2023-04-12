@@ -104,3 +104,29 @@ Force parse and redraw elements.
 Pan the view in desired direction. In addition, dynamic pan mode can be activated by the middle mouse button press.
 
 ## Miscellaneous
+
+![misc](https://user-images.githubusercontent.com/17029180/231557370-597e13ad-286c-40be-b936-3a0a65b2465b.svg)
+
+### Script
+CadZinho programming skills, using the Lua language.
+
+
+### Config
+
+CadZinho configuration.
+
+![config1](https://user-images.githubusercontent.com/17029180/231559279-06d79a23-b71a-484c-9d99-3ff68552f958.png)
+![config2](https://user-images.githubusercontent.com/17029180/231559288-a8f9d746-d8fb-4cd8-aed6-781e3a81bb9d.png)
+![config3](https://user-images.githubusercontent.com/17029180/231559292-a6bcf16b-ce4f-4a2d-9531-c7bb5c1eab9c.png)
+
+Elements raw information:
+![info](https://user-images.githubusercontent.com/17029180/231559797-6b73c01c-f040-4d66-9f97-386cc22be471.png)
+
+3D view (test preview):
+![3d](https://user-images.githubusercontent.com/17029180/231559935-b0b19bdb-e63d-465d-96a2-ede91d462c50.png)
+
+### About
+
+About CadZinho.
+
+![about](https://user-images.githubusercontent.com/17029180/231560041-69a4bd59-1f9f-4d9d-b775-2a3db8a8184e.png)
