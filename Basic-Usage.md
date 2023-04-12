@@ -83,8 +83,9 @@ Line types management
 ### Blocks
 
 Blocks management
-![block_creation](https://user-images.githubusercontent.com/17029180/231546929-b603bf2f-eb0a-47a3-91bd-71b24b288023.png)
+
 ![blk_mng1](https://user-images.githubusercontent.com/17029180/231546939-70630b9b-4512-42ea-8110-98a75ccb275d.png)
+![block_creation](https://user-images.githubusercontent.com/17029180/231546929-b603bf2f-eb0a-47a3-91bd-71b24b288023.png)
 
 ## View
 
