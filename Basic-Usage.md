@@ -4,6 +4,7 @@
 
 # Main Tools
 ## File
+
 ![file](https://user-images.githubusercontent.com/17029180/231464458-c7a42c52-c8c7-4182-b4cf-d0866d65f6f0.svg)
 
 ### New
@@ -11,6 +12,7 @@ Create a new drawing : clear current buffer, load default drawing file (seed.dxf
 
 ### Open
 Open a existing drawing file (.dxf). You can type the file path (paste or drop is accepted), or choose one from the recent list, or use the file explorer (see the picture below).
+
 ![open](https://user-images.githubusercontent.com/17029180/231466645-7f5af445-06f6-42af-84a9-0b79632f6b5b.png)
 
 ### Save
@@ -35,6 +37,7 @@ Attention: existing output files will be overwritten without warning.
 ![export2](https://user-images.githubusercontent.com/17029180/231467525-f3bbf4d7-12dc-49ce-a744-9ea345a073f4.png)
 
 ## Edit
+
 ![edit](https://user-images.githubusercontent.com/17029180/231530770-501a11c8-498e-48c1-92ed-0951a5c6fd48.svg)
 
 ### Copy
@@ -46,6 +49,7 @@ Copy and erase selected elements in drawing. This tool does not occupy the syste
 ### Paste
 Put copied elements in drawing. This tool does not use the system clipboard, serving only to paste drawing elements.
 It enters an interactive mode, where it is possible to control some parameters, such as scale and angle. Keyboard shortcut: **Ctrl+V**
+
 ![paste](https://user-images.githubusercontent.com/17029180/231533261-a068d4af-7a2d-4828-b0c4-ec511e92c2ec.png)
 
 ### Undo
@@ -61,11 +65,13 @@ Redo the changes. Keyboard shortcut: **Ctrl+R**
 ### Layers
 
 Layers management
+
 ![lay_mng](https://user-images.githubusercontent.com/17029180/231545648-af899e74-a1e3-4346-a659-bd2181503151.png)
 
 ### Text Styles
 
 Text styles and fonts management
+
 ![tstyle1](https://user-images.githubusercontent.com/17029180/231546142-fa1bf7d6-035e-444d-9ebe-42f3181a9304.png)
 ![tstyle2](https://user-images.githubusercontent.com/17029180/231546151-d9aa0c38-c056-4261-8d4a-0504fcb9a5b1.png)
 ![tstyle3](https://user-images.githubusercontent.com/17029180/231546155-d0a0b740-a7c2-4d6d-9831-4c0c1a13ed06.png)
@@ -75,6 +81,7 @@ Text styles and fonts management
 ### Line Types
 
 Line types management
+
 ![ltyp_mng1](https://user-images.githubusercontent.com/17029180/231546568-ff8018e0-9ffa-4492-9fba-60b7b5e0c26b.png)
 ![ltyp_mng2](https://user-images.githubusercontent.com/17029180/231546575-50b407e0-5184-4264-b294-95b85e1f642a.png)
 ![ltyp_mng3](https://user-images.githubusercontent.com/17029180/231546584-cc03f4b2-1620-4c48-87d4-de941ab9caef.png)
@@ -120,9 +127,11 @@ CadZinho configuration.
 ![config3](https://user-images.githubusercontent.com/17029180/231559292-a6bcf16b-ce4f-4a2d-9531-c7bb5c1eab9c.png)
 
 Elements raw information:
+
 ![info](https://user-images.githubusercontent.com/17029180/231559797-6b73c01c-f040-4d66-9f97-386cc22be471.png)
 
 3D view (test preview):
+
 ![3d](https://user-images.githubusercontent.com/17029180/231559935-b0b19bdb-e63d-465d-96a2-ede91d462c50.png)
 
 ### About
