@@ -65,9 +65,7 @@ Redo the changes. Keyboard shortcut: **Ctrl+R**
 
 ### Layers
 
-Layers management
-
-![lay_mng](https://user-images.githubusercontent.com/17029180/231545648-af899e74-a1e3-4346-a659-bd2181503151.png)
+See [Layer Management](https://github.com/zecruel/CadZinho/wiki/Intermediate-Usage#layer-management) at Intermediate Usage
 
 ### Text Styles
 
@@ -116,7 +114,7 @@ Pan the view in desired direction. In addition, dynamic pan mode can be activate
 ![misc](https://user-images.githubusercontent.com/17029180/231557370-597e13ad-286c-40be-b936-3a0a65b2465b.svg)
 
 ### Script
-CadZinho programming skills, using the Lua language.
+CadZinho programming skills, using the Lua language. See at [Advanced - Script](https://github.com/zecruel/CadZinho/wiki/Advanced-Usage#script).
 
 
 ### Config
@@ -127,9 +125,13 @@ CadZinho configuration.
 ![config2](https://user-images.githubusercontent.com/17029180/231559288-a8f9d746-d8fb-4cd8-aed6-781e3a81bb9d.png)
 ![config3](https://user-images.githubusercontent.com/17029180/231559292-a6bcf16b-ce4f-4a2d-9531-c7bb5c1eab9c.png)
 
+See more at [Advanced - Configuration](https://github.com/zecruel/CadZinho/wiki/Advanced-Usage#configuration).
+
 Elements raw information:
 
 ![info](https://user-images.githubusercontent.com/17029180/231559797-6b73c01c-f040-4d66-9f97-386cc22be471.png)
+
+See more at [Development - DXF Format](https://github.com/zecruel/CadZinho/wiki/Development#dxf-format).
 
 3D view (test preview):
 
