@@ -1,8 +1,6 @@
-* [Home](https://github.com/zecruel/CadZinho/wiki)
-* [Installation](https://github.com/zecruel/CadZinho/wiki/Dependencies)
-<details>
-<summary>Usage</summary>
-
+* [**Home**](https://github.com/zecruel/CadZinho/wiki)
+* [**Installation**](https://github.com/zecruel/CadZinho/wiki/Dependencies)
+* [**Usage**](https://github.com/zecruel/CadZinho/wiki/Basic-Usage)
   * [Overview](https://github.com/zecruel/CadZinho/wiki/Basic-Usage)
   * [Basic](https://github.com/zecruel/CadZinho/wiki/Basic-Usage)
     * [Main](https://github.com/zecruel/CadZinho/wiki/Basic-Usage#main-tools)
@@ -10,4 +8,3 @@
   * [Intermediate](https://github.com/zecruel/CadZinho/wiki/Basic-Usage)
   * [Advanced](https://github.com/zecruel/CadZinho/wiki/Basic-Usage)
 
-</details>
