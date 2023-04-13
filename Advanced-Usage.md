@@ -1,4 +1,4 @@
-## Configure
+## Configuration
 
 ## Preferences
 ### Library
