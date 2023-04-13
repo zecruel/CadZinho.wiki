@@ -18,7 +18,7 @@
     * [Dimmensions](https://github.com/zecruel/CadZinho/wiki/Intermediate-Usage#dimmensions)
     * [Hatches](https://github.com/zecruel/CadZinho/wiki/Intermediate-Usage#hatches)
     * [Line Types Management](https://github.com/zecruel/CadZinho/wiki/Intermediate-Usage#line-types-management)
-  * [**Advanced**](https://github.com/zecruel/CadZinho/wiki/Basic-Usage)
+  * [**Advanced**](https://github.com/zecruel/CadZinho/wiki/Advanced-Usage)
     * [Configuration](https://github.com/zecruel/CadZinho/wiki/Advanced-Usage#configuration)
     * [Preferences](https://github.com/zecruel/CadZinho/wiki/Advanced-Usage#preferences)
       * [Library](https://github.com/zecruel/CadZinho/wiki/Advanced-Usage#library)
