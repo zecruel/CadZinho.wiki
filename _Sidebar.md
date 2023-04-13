@@ -13,4 +13,5 @@
       * [Editing](https://github.com/zecruel/CadZinho/wiki/Basic-Usage#main-tools)
   * [Intermediate](https://github.com/zecruel/CadZinho/wiki/Basic-Usage)
   * [Advanced](https://github.com/zecruel/CadZinho/wiki/Basic-Usage)
+* [Technical characteristics](https://github.com/zecruel/CadZinho/wiki/Technical-characteristics)
 
