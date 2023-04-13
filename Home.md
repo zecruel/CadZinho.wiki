@@ -1,6 +1,6 @@
 # Welcome to the CadZinho wiki!
 
-![logo](https://user-images.githubusercontent.com/17029180/231843718-f9ec5e6b-0fb0-46b1-8939-2e7bc448c856.png)
+![Logo](https://user-images.githubusercontent.com/17029180/231867156-5f885c1d-d321-4ad1-8daa-c3aacbdfa351.png)
 
 CadZinho is a Computer Aided Design (CAD) software, aimed at a desktop application for 2D technical drawings.
 
