@@ -5,7 +5,7 @@
   * [**Basic**](https://github.com/zecruel/CadZinho/wiki/Basic-Usage)
     * [Drawing Area](https://github.com/zecruel/CadZinho/wiki/Basic-Usage#main-tools)
     * [Main](https://github.com/zecruel/CadZinho/wiki/Basic-Usage#main-tools)
-    * [Properties](https://github.com/zecruel/CadZinho/wiki/Basic-Usage#edit)
+    * [Properties](https://github.com/zecruel/CadZinho/wiki/Basic-Usage#main-tools)
     * [Quick Tools](https://github.com/zecruel/CadZinho/wiki/Basic-Usage#main-tools)
       * [Select](https://github.com/zecruel/CadZinho/wiki/Basic-Usage#main-tools)
     * [Drawing Tools](https://github.com/zecruel/CadZinho/wiki/Basic-Usage#main-tools)
