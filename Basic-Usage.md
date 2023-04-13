@@ -107,13 +107,13 @@ CadZinho configuration.
 ![config2](https://user-images.githubusercontent.com/17029180/231559288-a8f9d746-d8fb-4cd8-aed6-781e3a81bb9d.png)
 ![config3](https://user-images.githubusercontent.com/17029180/231559292-a6bcf16b-ce4f-4a2d-9531-c7bb5c1eab9c.png)
 
-See more at [Advanced - Configuration](https://github.com/zecruel/CadZinho/wiki/Advanced-Usage#configuration).
+See more in [Advanced - Configuration](https://github.com/zecruel/CadZinho/wiki/Advanced-Usage#configuration).
 
 Elements raw information:
 
 ![info](https://user-images.githubusercontent.com/17029180/231559797-6b73c01c-f040-4d66-9f97-386cc22be471.png)
 
-See more at [Development - DXF Format](https://github.com/zecruel/CadZinho/wiki/Development#dxf-format).
+See more in [Development - DXF Format](https://github.com/zecruel/CadZinho/wiki/Development#dxf-format).
 
 3D view (test preview):
 
@@ -124,3 +124,26 @@ See more at [Development - DXF Format](https://github.com/zecruel/CadZinho/wiki/
 About CadZinho.
 
 ![about](https://user-images.githubusercontent.com/17029180/231560041-69a4bd59-1f9f-4d9d-b775-2a3db8a8184e.png)
+
+# Properties
+
+# Quick Tools
+
+## Select
+## Measure
+## Element properties
+## Find and Replace
+## Plugins
+
+See in [Advanced - Plugins](https://github.com/zecruel/CadZinho/wiki/Advanced-Usage#plugins).
+
+# Drawing Tools
+## Place
+
+## Modify
+
+## Dimmensions
+
+See in [Intermediate - Dimmensions](https://github.com/zecruel/CadZinho/wiki/Intermediate-Usage#dimmensions).
+
+
