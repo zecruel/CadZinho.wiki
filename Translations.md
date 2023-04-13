@@ -1,0 +1,1 @@
+Translations for CadZinho interface (localisation)
