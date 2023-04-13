@@ -1,8 +1,8 @@
-Welcome to the CadZinho wiki!
+# Welcome to the CadZinho wiki!
 
 CadZinho is a Computer Aided Design (CAD) software, aimed at a desktop application for 2D technical drawings.
 
-**Try it**: [Releases](https://github.com/zecruel/CadZinho/releases/)
+## **Try it**: [Releases](https://github.com/zecruel/CadZinho/releases/)
 
 ### CadZinho main objectives:
 
@@ -14,7 +14,7 @@ CadZinho is a Computer Aided Design (CAD) software, aimed at a desktop applicati
 
 * Natively open, view, create and modify DXF files
 * Uses the "modern" DXF standard (2007 version)
-* Some upported entities: 
+* Some upported entities ( [see](https://github.com/zecruel/CadZinho/wiki/Technical-characteristics) ): 
   * Line, Polyline, Spline
   * Circle, Arc, Ellipse and ellipcal arc
   * Text and MText (rich formated text)
@@ -29,7 +29,7 @@ CadZinho is a Computer Aided Design (CAD) software, aimed at a desktop applicati
 * Text type management, with support for SHP, SHX, TTF fonts
 * Linetype management, with support for LIN files and complex linetypes (with shapes)
 * Hatch management, with support for PAT files
-* Create print files (PDF, SVG, PS and image)
+* Create print files (PDF, SVG, PS and image formats)
 * Export to G-code and HPGL formats
 * Lua scripting language for extension, which allows configuration, macros, custom interface and custom interactive mode
 
