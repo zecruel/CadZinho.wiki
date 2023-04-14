@@ -2,7 +2,11 @@
 
 ![overview](https://user-images.githubusercontent.com/17029180/231463870-29946eaf-266a-455c-bac2-7922796b963c.svg)
 
+# Input
+
 Since CadZinho is a desktop application, the use of mouse and keyboard is assumed as input.
+
+### Mouse behavior
 
 ![mouse](https://user-images.githubusercontent.com/17029180/232060153-d51b353c-94a1-4086-aed0-1ef339d1f18d.svg)
 
@@ -34,5 +38,9 @@ Since CadZinho is a desktop application, the use of mouse and keyboard is assume
 * **AA**: Move elements
 * **ASD**: Rotate elements
 * **DSA**: Scale elements
+
+# Tools options
+
+The options for each tool and data entry are controlled by the contextual panel in most cases, or else by specific panels that will appear when activating the tool. Contextual panel controls are dynamic, appearing according to the active tool and selected options. The contextual panel also displays instruction messages for the steps to be performed by the user. See example in the figure below.
 
 ![contextual](https://user-images.githubusercontent.com/17029180/232060223-f63d64e2-2f41-4811-a3e5-c4e86cab5c4f.svg)
