@@ -21,7 +21,7 @@ Write current drawing buffer to file in DXF 2007 format. If the file exists, a w
 ### Print
 Create a printable file from current drawing. It is possible to generate PDF, SVG, PS and image files.
 
-Attention: existing output files will be overwritten without warning.
+**Attention**: existing output files will be overwritten without warning.
 
 ![print1](https://user-images.githubusercontent.com/17029180/231467029-1b3d1795-59b0-4379-80cd-8bab35b05f0e.png)
 ![print2](https://user-images.githubusercontent.com/17029180/231467043-0a463ea4-f72a-4c9f-82e8-da8ca90593f1.png)
@@ -30,7 +30,7 @@ Attention: existing output files will be overwritten without warning.
 ### Export
 Export current drawing to other file formats. It is possible to generate G-code and HPGL files, typical formats used by CNC engraving and cut machines. This is still a preview feature, a work in progress.
 
-Attention: existing output files will be overwritten without warning.
+**Attention**: existing output files will be overwritten without warning.
 
 ![export1](https://user-images.githubusercontent.com/17029180/231467513-e8c36458-24d2-46f8-a5b3-1846fcecbe00.png)
 ![export2](https://user-images.githubusercontent.com/17029180/231467525-f3bbf4d7-12dc-49ce-a744-9ea345a073f4.png)
@@ -100,26 +100,13 @@ Pan the view in desired direction. In addition, dynamic pan mode can be activate
 ### Script
 CadZinho programming skills, using the Lua language. See at [Advanced - Script](https://github.com/zecruel/CadZinho/wiki/Advanced-Usage#script).
 
-
 ### Config
 
-CadZinho configuration.
+CadZinho configuration. See more in [Advanced - Configuration](https://github.com/zecruel/CadZinho/wiki/Advanced-Usage#configuration), in [Development - DXF Format](https://github.com/zecruel/CadZinho/wiki/Development#dxf-format) and .
 
 ![config1](https://user-images.githubusercontent.com/17029180/231559279-06d79a23-b71a-484c-9d99-3ff68552f958.png)
 ![config2](https://user-images.githubusercontent.com/17029180/231559288-a8f9d746-d8fb-4cd8-aed6-781e3a81bb9d.png)
 ![config3](https://user-images.githubusercontent.com/17029180/231559292-a6bcf16b-ce4f-4a2d-9531-c7bb5c1eab9c.png)
-
-See more in [Advanced - Configuration](https://github.com/zecruel/CadZinho/wiki/Advanced-Usage#configuration).
-
-Elements raw information:
-
-![info](https://user-images.githubusercontent.com/17029180/231559797-6b73c01c-f040-4d66-9f97-386cc22be471.png)
-
-See more in [Development - DXF Format](https://github.com/zecruel/CadZinho/wiki/Development#dxf-format).
-
-3D view (test preview):
-
-![3d](https://user-images.githubusercontent.com/17029180/231559935-b0b19bdb-e63d-465d-96a2-ede91d462c50.png)
 
 ### About
 
