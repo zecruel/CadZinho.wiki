@@ -13,6 +13,7 @@ Since CadZinho is a desktop application, the use of mouse and keyboard is assume
 ### Keyboard shortcuts:
 
 * **Esc**: Cancel (same as mouse right-click)
+* **Del**: Remove elements
 * **Space bar**: Lock direction
 * **Ctrl+C**: Copy selected elements
 * **Ctrl+X**: Cut selected elements
