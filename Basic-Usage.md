@@ -86,11 +86,22 @@ Zoom modes:
 * Rectangle
 * Adjust: fit all visible elements in current window size.
 
+Keyboard shortcuts:
+* Zoom in: **Ctrl+** ➕
+* Zoom out: **Ctrl+** ➖
+
 ### Redraw
 Force parse and redraw elements.
 
 ### Pan
 Pan the view in desired direction. In addition, dynamic pan mode can be activated by the middle mouse button press.
+
+Keyboard shortcuts:
+* Pan up: **Ctrl+** ⬆️
+* Pan down: **Ctrl+** ⬇️
+* Pan left: **Ctrl+** ⬅️
+* Pan right: **Ctrl+** ➡️
+
 
 ## Miscellaneous
 
