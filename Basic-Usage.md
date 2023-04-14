@@ -133,18 +133,24 @@ About CadZinho.
 
 # Quick Tools
 
-## Select
-## Measure
-## Element properties
-## Find and Replace
-## Plugins
+![quick](https://user-images.githubusercontent.com/17029180/232125931-46126050-ffdb-446f-a1db-e10f283c5ca9.svg)
+
+### Select
+### Measure
+### Element properties
+### Find and Replace
+### Plugins
 
 See in [Advanced - Plugins](https://github.com/zecruel/CadZinho/wiki/Advanced-Usage#plugins).
 
 # Drawing Tools
 ## Place
 
+![place](https://user-images.githubusercontent.com/17029180/232125611-7fe434c4-1406-4a3b-9da6-825f48e3e5fd.svg)
+
 ## Modify
+
+![modify](https://user-images.githubusercontent.com/17029180/232125750-75951a41-4a16-49bd-8ad4-9cc5e4d6211d.svg)
 
 ## Dimmensions
 
