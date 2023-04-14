@@ -102,7 +102,6 @@ Keyboard shortcuts:
 * Pan left: **Ctrl+** ⬅️
 * Pan right: **Ctrl+** ➡️
 
-
 ## Miscellaneous
 
 ![misc](https://user-images.githubusercontent.com/17029180/231557370-597e13ad-286c-40be-b936-3a0a65b2465b.svg)
@@ -124,11 +123,25 @@ About CadZinho.
 
 # Properties
 
+### Layer
+![layer1](https://user-images.githubusercontent.com/17029180/232130193-1213c581-4241-4573-9b22-4970380b0c38.png)
+
+### Color
+![color1](https://user-images.githubusercontent.com/17029180/232129976-5babec59-bc65-4704-9b1e-445474e02474.png)
+
+### Line type
+![ltype1](https://user-images.githubusercontent.com/17029180/232130164-15002216-6f04-4f35-81d9-1054a1bdc752.png)
+
+### Line weight
+![lw1](https://user-images.githubusercontent.com/17029180/232130148-83c91765-b8ad-4ff3-91c3-143af49e89c8.png)
+
 # Quick Tools
 
 ![quick](https://user-images.githubusercontent.com/17029180/232125931-46126050-ffdb-446f-a1db-e10f283c5ca9.svg)
 
 ### Select
+
+
 ### Measure
 ### Element properties
 ### Find and Replace
@@ -148,5 +161,12 @@ See in [Advanced - Plugins](https://github.com/zecruel/CadZinho/wiki/Advanced-Us
 ## Dimmensions
 
 See in [Intermediate - Dimmensions](https://github.com/zecruel/CadZinho/wiki/Intermediate-Usage#dimmensions).
+
+# Coordinates
+
+# Attractors
+
+# Navigation
+
 
 
