@@ -154,9 +154,57 @@ See in [Advanced - Plugins](https://github.com/zecruel/CadZinho/wiki/Advanced-Us
 
 ![place](https://user-images.githubusercontent.com/17029180/232125611-7fe434c4-1406-4a3b-9da6-825f48e3e5fd.svg)
 
+### Line
+
+### Polyline
+
+### Rectangle
+
+### Text
+
+### Circle and Arc
+
+### Ellipse
+
+### Point
+
+### Spline
+
+### Hatch
+
+### Rich Text
+
+### Insert Block
+
+
 ## Modify
 
 ![modify](https://user-images.githubusercontent.com/17029180/232125750-75951a41-4a16-49bd-8ad4-9cc5e4d6211d.svg)
+
+### Move
+
+### Duplicate
+
+### Scale
+
+### Rotate
+
+### Mirror
+
+### Remove
+
+### Explode
+
+### Add Attribute
+
+### Edit Attribute
+
+### Edit Text
+
+### Text Properties
+
+### Vertex
+
 
 ## Dimmensions
 
@@ -167,6 +215,3 @@ See in [Intermediate - Dimmensions](https://github.com/zecruel/CadZinho/wiki/Int
 # Attractors
 
 # Navigation
-
-
-
