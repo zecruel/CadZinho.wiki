@@ -102,11 +102,9 @@ CadZinho programming skills, using the Lua language. See at [Advanced - Script](
 
 ### Config
 
-CadZinho configuration. See more in [Advanced - Configuration](https://github.com/zecruel/CadZinho/wiki/Advanced-Usage#configuration), in [Development - DXF Format](https://github.com/zecruel/CadZinho/wiki/Development#dxf-format) and .
+CadZinho configuration. See more in [Advanced - Configuration](https://github.com/zecruel/CadZinho/wiki/Advanced-Usage#configuration), in [Translations](https://github.com/zecruel/CadZinho/wiki/Translations), in [Development - DXF Format](https://github.com/zecruel/CadZinho/wiki/Development#dxf-format) and [3D View](https://github.com/zecruel/CadZinho/wiki/Development#3d).
 
 ![config1](https://user-images.githubusercontent.com/17029180/231559279-06d79a23-b71a-484c-9d99-3ff68552f958.png)
-![config2](https://user-images.githubusercontent.com/17029180/231559288-a8f9d746-d8fb-4cd8-aed6-781e3a81bb9d.png)
-![config3](https://user-images.githubusercontent.com/17029180/231559292-a6bcf16b-ce4f-4a2d-9531-c7bb5c1eab9c.png)
 
 ### About
 
