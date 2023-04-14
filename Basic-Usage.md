@@ -40,14 +40,31 @@ Export current drawing to other file formats. It is possible to generate G-code 
 ![edit](https://user-images.githubusercontent.com/17029180/231530770-501a11c8-498e-48c1-92ed-0951a5c6fd48.svg)
 
 ### Copy
-Copy selected elements in drawing. This tool does not occupy the system clipboard. Keyboard shortcut: **Ctrl+C**
+Copy selected elements in drawing.
+
+This tool was designed to transfer elements between files or between application instances. For elements of the same drawing, it is more suitable to use the [modification tools](https://github.com/zecruel/CadZinho/wiki/Basic-Usage#modify).
+
+This tool does not occupy the system clipboard.
+
+Keyboard shortcut: **Ctrl+C**
 
 ### Cut
-Copy and erase selected elements in drawing. This tool does not occupy the system clipboard. Keyboard shortcut: **Ctrl+X**
+Copy and erase selected elements in drawing.
+
+This tool was designed to transfer elements between files or between application instances. For elements of the same drawing, it is more suitable to use the [modification tools](https://github.com/zecruel/CadZinho/wiki/Basic-Usage#modify).
+
+This tool does not occupy the system clipboard.
+
+Keyboard shortcut: **Ctrl+X**
 
 ### Paste
-Put copied elements in drawing. This tool does not use the system clipboard, serving only to paste drawing elements.
-It enters an interactive mode, where it is possible to control some parameters, such as scale and angle. Keyboard shortcut: **Ctrl+V**
+Put copied elements in drawing. It enters an interactive mode, where it is possible to control some parameters, such as scale and angle. 
+
+This tool was designed to transfer elements between files or between application instances. For elements of the same drawing, it is more suitable to use the [modification tools](https://github.com/zecruel/CadZinho/wiki/Basic-Usage#modify).
+
+This tool does not use the system clipboard, serving only to paste drawing elements.
+
+Keyboard shortcut: **Ctrl+V**
 
 ![paste](https://user-images.githubusercontent.com/17029180/231533261-a068d4af-7a2d-4828-b0c4-ec511e92c2ec.png)
 
