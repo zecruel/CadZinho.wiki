@@ -1,5 +1,5 @@
 * [**Home**](https://github.com/zecruel/CadZinho/wiki)
-* [**Installation**](https://github.com/zecruel/CadZinho/wiki/Dependencies)
+* [**Installation**](https://github.com/zecruel/CadZinho/wiki/Installation)
 * [**Usage**](https://github.com/zecruel/CadZinho/wiki/Usage-Overview)
   * [**Overview**](https://github.com/zecruel/CadZinho/wiki/Usage-Overview)
   * [**Basic**](https://github.com/zecruel/CadZinho/wiki/Basic-Usage#drawing-area)
