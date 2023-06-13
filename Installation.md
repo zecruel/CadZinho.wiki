@@ -4,20 +4,43 @@
 ## NOTE: It's recommended that you install the latest drivers for your video card since CadZinho uses OpenGL to take advantage of hardware acceleration for rendering.
 
 # Windows
-Download the latest windows.zip (or windows_msvc.zip) to your computer, unzip it to a folder of your choice, authorize the execution of cadzinho.exe and run it. No administrator privileges required.
+1. Download the latest `windows.zip` (or `windows_msvc.zip`) to your computer
+2. Unzip it to a folder of your choice
+3. Authorize the execution of `cadzinho.exe`
+4. Run `cadzinho.exe`, no administrator privileges required.
 
 # Linux
 There are some ways to install CadZinho on Linux:
 
-- Regular way
+### Debian based distributions (eg. Ubuntu, Mint)
+1. Download `cadzinho_x.x.x_amd64.deb` to your computer
+2. Use `apt` command line utility (or other [tool](https://linuxize.com/post/how-to-install-deb-packages-on-ubuntu/) of your choice):
+> sudo apt install full-path-of-downloaded-file/cadzinho_x.x.x_amd64.deb
 
-Download the latest linux.zip, unzip it to:
-* ~/.local/    -   for current user only, or
-* /usr/     - for all users (need root privileges)
+### Red Hat based distributions (eg. Fedora, OpenSUSE)
+1. Download `cadzinho_x.x.x-x.x86_64.rpm` to your computer
+2. Use `rpm` command line utility (or other [tool](https://www.geeksforgeeks.org/how-to-install-rpm-packages-on-linux/) of your choice):
+>sudo rpm -i full-path-of-downloaded-file/cadzinho_x.x.x-x.x86_64.rpm
 
-Make cadzinho file executable (chmod +x) and run it.
+### Arch Linux based distributions (eg. Manjaro)
+**Binaries:**
+1. Download `cadzinho_x.x.x-x.x86_64.pkg.tar.zst` to your computer
+2. Use `pacman` command line utility:
+>sudo pacman -U full-path-of-downloaded-file/cadzinho_x.x.x-x.x86_64.pkg.tar.zst
 
-- AppImage
+**Source:**
+1. Go to [https://aur.archlinux.org/packages/cadzinho](https://aur.archlinux.org/packages/cadzinho)
+2. Run the following commands:
+>sudo pacman -S --needed base-devel git
+
+>git clone https://aur.archlinux.org/cadzinho.git
+
+>cd cadzinho
+
+>sudo makepkg -si
+
+
+### AppImage
 
 Download the latest linux_appimage.zip, unzip it to a folder of your choice, make CadZinho-x86_64.AppImage file executable (chmod +x) and run it.
 
