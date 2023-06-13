@@ -9,7 +9,7 @@ Download the latest windows.zip (or windows_msvc.zip) to your computer, unzip it
 # Linux
 There are some ways to install CadZinho on Linux:
 
-### Regular way
+- Regular way
 
 Download the latest linux.zip, unzip it to:
 * ~/.local/    -   for current user only, or
@@ -17,11 +17,11 @@ Download the latest linux.zip, unzip it to:
 
 Make cadzinho file executable (chmod +x) and run it.
 
-### AppImage
+- AppImage
 
 Download the latest linux_appimage.zip, unzip it to a folder of your choice, make CadZinho-x86_64.AppImage file executable (chmod +x) and run it.
 
-### macOS
+# macOS
 
 Download the latest macos.zip to your computer, double click on the icon to open the archive, copy CadZinho.App to your Applications folder and then launch it from there.
 
