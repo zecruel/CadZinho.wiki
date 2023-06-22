@@ -4,6 +4,12 @@
 ## NOTE: It's recommended that you install the latest drivers for your video card since CadZinho uses OpenGL to take advantage of hardware acceleration for rendering.
 
 # Windows
+
+### Regular installation
+
+Download the latest `cadzinho.msi` file and execute it (administrator privileges required).
+
+### Portable
 1. Download the latest `windows.zip` (or `windows_msvc.zip`) to your computer
 2. Unzip it to a folder of your choice
 3. Authorize the execution of `cadzinho.exe`
@@ -46,7 +52,9 @@ Download the latest linux_appimage.zip, unzip it to a folder of your choice, mak
 
 # macOS
 
-Download the latest macos.zip to your computer, double click on the icon to open the archive, copy CadZinho.App to your Applications folder and then launch it from there.
+1. Download the latest macos.zip to your computer
+2. Double click on the icon to open the archive
+3. Copy CadZinho.App to your Applications folder and then launch it from there.
 
 # Compile from source
 
