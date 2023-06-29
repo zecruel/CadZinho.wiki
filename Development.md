@@ -2,6 +2,22 @@ Technical information for development of CadZinho
 
 ## Design choices
 
+Remembering Cadzinho's main objectives: **free**, **portable** and **extensible**
+
+**Why is the license MIT?**
+
+**Why is C main programming language?**
+
+**Why DXF as the file specification?**
+
+**Why Nuklear as the GUI library?**
+
+**Why is Lua the extension language?**
+
+**Why SDL?**
+
+**Why OpenGL?**
+
 ## DXF Format
 
 Elements raw information:
