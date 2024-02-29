@@ -14,8 +14,8 @@ Available themes:
 * Dark
 * Brown
 * Purple
-* Dracula
-* Nuklear
+* [Dracula](https://github.com/dracula/dracula-theme)
+* [Nuklear](https://github.com/Immediate-Mode-UI/Nuklear)
 
 ![dracula](https://github.com/zecruel/CadZinho/assets/17029180/4904dc09-afd4-48b2-8886-e665f6b3de29)
 
@@ -46,6 +46,8 @@ Delay time for screen update, in milliseconds (values between 1-100). Decreasing
 ### Plugins
 
 ## Script
+Integrated with ZeroBrane Studio (Lua IDE) - [https://studio.zerobrane.com/](https://studio.zerobrane.com/)
+
 ![script](https://github.com/zecruel/CadZinho/assets/17029180/86a8c636-7540-470b-94e5-1e433e30d6f2)
 
 
