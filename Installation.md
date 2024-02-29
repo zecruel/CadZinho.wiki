@@ -67,3 +67,4 @@ Headers and libraries not included in source code:
 * OpenGL 3.2 - [https://www.opengl.org/](https://www.opengl.org/)
 * GLEW 2.1.0 - [http://glew.sourceforge.net/](http://glew.sourceforge.net/)
 * dirent - [https://github.com/tronkko/dirent](https://github.com/tronkko/dirent)
+* SDL_net (for [ZeroBrane Studio](https://studio.zerobrane.com/) integration)- [https://github.com/libsdl-org/SDL_net](https://github.com/libsdl-org/SDL_net/releases)
