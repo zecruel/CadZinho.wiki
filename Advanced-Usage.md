@@ -17,6 +17,8 @@ Available themes:
 * Dracula
 * Nuklear
 
+![dracula](https://github.com/zecruel/CadZinho/assets/17029180/4904dc09-afd4-48b2-8886-e665f6b3de29)
+
 ### Cursors
 Available cursors:
 * Cross (default)
@@ -35,7 +37,6 @@ Themes suggest background colors
 ### Refresh delay
 Delay time for screen update, in milliseconds (values between 1-100). Decreasing its value will increase the frame rate, but also the CPU usage.
 
-![dracula](https://github.com/zecruel/CadZinho/assets/17029180/4904dc09-afd4-48b2-8886-e665f6b3de29)
 
 ## Preferences
 ### Library
